@@ -9,10 +9,13 @@
 6. [Skills](#skills)
 7. [Técnicas de Ki](#técnicas-de-ki)
 8. [Maestria de transformações](#maestria-de-transformações)
+9. [Trades](#trades)
 
 ---
 
 Modpack com NTM: Space e Dragon Block C como mods principais, contendo OpenComputers, Applied Energistics 2, Buildcraft, Bibliocraft, CustomNPC+ DBC Addon e outros como suporte. Não julgue meus gostos.
+
+Este modpack não abrange conteúdo de Drago Ball Super e tampouco de Dragon Ball GT, e além disso o sistema de sagas (modo história) está desabilitado.
 
 ## Instalação
 
@@ -26,29 +29,31 @@ Para ficar mais forte, é necessário farmar TP (training points), que é ganho 
 
 Perceberá que começou o jogo com 3 lingotes de cobalto, dois gravetos, uma semente dos deuses e um peso de peso 5. Use o cobalto para fazer uma picareta ou machado. Este material é um de muitos que possui habilidades especiais configuráveis com a tecla Alt (tecla padrão). Não me agrada quando ferramentas quebram, então adicionei um mod que dá a todos os itens a tag de inquebrável. Para equipar o peso e roupas, segura Ctrl (tecla padrão) e abra o inventário.
 
-Ao morrer, será transportado ao Outro Mundo™, onde sofrerá uma penalidade de 5 minutos antes que possa reviver e ser transportado de volta ao spawn do mundo. Também há a possibilidade de viajar o Caminho da Serpente™ para chegar ao planeta do Kaioh do norte, cuja função é treinar e aprender skills diferentes das de Kami-sama.
+Ao morrer, será transportado ao Outro Mundo™, onde sofrerá uma penalidade de 5 minutos antes que possa reviver e ser transportado de volta ao spawn do mundo. Também há a possibilidade de viajar o Caminho da Serpente™ para chegar ao planeta do kaioh do norte, cuja função é treinar e aprender skills diferentes das de Kami-sama.
 
 NEI (Not Enough Items) é o seu melhor amigo, juntamente da [wiki](https://nucleartech.wiki/wiki/Main_Page), use-os para saber o que fazer no NTM. Geralmente se começa com uma stirling engine ou solar boiler como geração, e crucible, blast furnace, burner press e shredder como máquinas. Então se segue o refinamento de petróleo.
 
 ## Atributos
 
+A quantia máxima de atributos é 1000.
+
 - STR: Strength
 - DEX: Dexterity
 - CON: Constitution
 - WIL: Will Power
-- MND: Mind, de fato o atributo mais importante, que possibilita aumentar o ganho de TP (training points) e serve como moeda para ganho e melhora de skills
+- MND: Mind, de fato o atributo mais importante; possibilita aumentar o ganho de TP (training points) e serve como moeda para ganho e melhora de skills
 - SPI: Spirit
 
 ### Stats
 
-- Melee Damage (Strength): dano de ataques corpo-a-corpo
-- Defense (Dexterity): redução de dano
-- Body (Constitution): quantidade máxima de vida
-- Action Time (Constitution): endlag de ataques (?)
-- Ki Power (Will Power): dano de ataques de ki
-- Max Ki (Spirit): quantidade máxima de ki
-- Running (Dexterity): velocidade de corrida
-- Flying (Mind + Fly skill): velocidade de voo
+- Melee Damage (STR): dano de ataques corpo-a-corpo
+- Defense (DEX + Endurance): redução de dano
+- Body (CON): quantidade máxima de vida
+- Action Time (DEX e CON): endlag de ataques (?)
+- Ki Power (WIL): dano de ataques de ki
+- Max Ki (SPI): quantidade máxima de ki
+- Running (DEX + Dash skill): velocidade de corrida
+- Flying (MND + Fly skill): velocidade de voo
 
 #### Stats Escondidos
 
@@ -69,14 +74,14 @@ As classes definem o multiplicador de cada atributo.
 
 Classe mais balanceada.
 
-- Melee Damage: 60%
-- Defense: 10%
-- Body: 100%
-- Stamina: 200%
-- Energy Power: 50%
-- Max Ki: 400%
-- Max Skills: 200%
-- Speed: 125%
+- Melee Damage: 5% - 50 de dano com 1k em STR
+- Defense: 10% - 100 e 20 armor com 1k em DEX
+- Body: 100% - 1000 com 1k em CON
+- Stamina: 200% - 2000 com 1k em ?
+- Energy Power: 8% - 80 de dano com 1k em WIL 
+- Max Ki: 400% - 4000 com 1k em SPI
+- Max Skills: 100% +2
+- Speed: 130%
 - Regen Rate Body: 120%
 - Regen Rate Stamina: 120%
 - Regen Rate Energy: 120%
@@ -86,13 +91,13 @@ Classe mais balanceada.
 
 Classe para melhor uso de ki.
 
-- Melee Damage: 60%
-- Defense: 10%
-- Body: 90%
-- Stamina: 200%
-- Ki Power: 50%
-- Max Ki: 400%
-- Max Skills: 0%
+- Melee Damage: 4% - 40 de dano com 1k em STR
+- Defense: 10% - 100 e 20 armor com 1k em DEX
+- Body: 90% - 900 com 1k em CON
+- Stamina: 200% - 2000 com 1k em ?
+- Ki Power: 9% - 90 de dano com 1k em WIL
+- Max Ki: 600% - 6000 com 1k em SPI
+- Max Skills: 100%
 - Speed: 125%
 - Regen Rate Body: 80%
 - Regen Rate Stamina: 100%
@@ -103,13 +108,13 @@ Classe para melhor uso de ki.
 
 Classe focada em combate corpo-a-corpo.
 
-- Melee Damage: 60%
-- Defense: 10%
-- Body: 110%
-- Stamina: 200%
-- Ki Power: 50%
-- Max Ki: 400%
-- Max Skills: 0%
+- Melee Damage: 6% - 60 de dano com 1k em STR
+- Defense: 10% - 100 e 20 armor com 1k em DEX
+- Body: 110% - 1100 com 1k em CON
+- Stamina: 200% - 2000 com 1k em ?
+- Ki Power: 8% - 80 de dano com 1k em WIL 
+- Max Ki: 400% - 4000 com 1k em SPI
+- Max Skills: 100%
 - Speed: 125%
 - Regen Rate Body: 150%
 - Regen Rate Stamina: 200%
@@ -160,7 +165,7 @@ Após reviver, ganha um adicional de atributos de 7% DEX, 7% STR e 7% WIL, poden
 
 ### Namekian
 
-- Atributo em destaque: Mind +10%
+- Atributo em destaque: Will Power +20%
 
 #### Habilidade Única: Regeneration
 
@@ -173,7 +178,14 @@ O namekiano consegue regenerar sua vida ao carregar o ki (botão C por padrão) 
 
 ### Arcosian
 
-- Atributo em destaque: nenhum
+#### Atributos
+
+- STR: 88%
+- DEX: 88%
+- CON: 88%
+- WIL: 88%
+- MND: 100%
+- SPI: 100%
 
 #### Habilidade Única: Power Points
 
@@ -187,7 +199,8 @@ A raça arcosiana é a única em que a forma base (forma final) possui maestria 
 - Form 1: -60%
 - Form 2: -40%
 - Form 3: -30%
-- Form 5: +10%
+- Form 4 (Base): +0%
+- Form 5: +5%
 - Ultimate: +20%
 
 ### Majin
@@ -228,12 +241,50 @@ Ao chegar em 30% da vida, o humano ganha +10% CON e +10% DEX por 3 minutos, com 
 
 ## Skills
 
-Por conveniência, todas skills são ensinadas pelo Kami-Sama no spawn da terra
+Por conveniência, a maioria das skills são ensinadas pelo Kami-sama no spawn da terra. Outras skills são ensinadas pelo senhor kaioh do norte
+
+### Ensinadas por Kami-sama
+
+- Fly - 600 TP, 5 MND: abilita o voo e melhora velocidade de voo
+- Jump - 40 TP, 5 MND: melhora altura do pulo e reduz dano de queda em 100 blocos por nível
+- Potential Unlock - 400 TP, 5 MND: dá a capacidade de exercer acima de 50% do poder
+- Endurance - 150 TP, 10 MND: redução de dano extra
+- Meditation - 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurafa
+- Ki Boost - 800 TP, 10 MND: melhora a reserva de ki em 1% por nível
+- Ki Sense - 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
+- Fusion - 300 TP, 10 MND: funde dois players, com apenas um tomando o controle do corpo enquanto o outro apenas carrega o ki; cada nível melhora a chance de sucesso em 10%, que leva o nível de fusão de ambos players em consideração
+
+### Ensinadas por kaioh do norte
+
+- Fly - 600 TP, 5 MND: abilita o voo e melhora velocidade de voo
+- Potential Unlock - 400 TP, 5 MND: dá a capacidade de exercer acima de 50% do poder
+- Endurance - 150 TP, 10 MND: redução de dano extra
+- Meditation - 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurafa
+- Ki Sense - 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
+- Ki Protection - 700 TP, 10 MND: reduz o dano recebido ao custo de ki
+- Ki Fist - 1000 TP, 10 MND: aumenta o dano corporal ao custo de ki; pode ser combado com Ki Infuse para armas feitas de ki
+- Ki Infuse - 200 TP, 10 MND: aumenta o dano de projéteis (não contando ataques de ki) ao custo de ki; pode ser combado com Ki Fist para armas feitas de ki
+- Defense Penetration - 600 TP, 10 MND: ignora a defesa do oponente em 1% por nível
+- Instant Transmission - 5000 TP, 10 MND: teleporta o usuário e até mais pessoas até a entidade mirada, mesmo através de paredes, ou até um membro de seu grupo ao apertar do botão de função secundária (Alt por padrão) + M2
+- Kaioken - 400 TP, 15 MND: transformação que multiplica o dano do usuário em até 250% mas apresenta risco de vida
 
 ## Técnicas de Ki
 
-depois escrevo
+depois escrevo mas da pra criar, upar e ensinar ataques de ki
 
 ## Maestria de transformações
 
 Todas formas, exceto a base (com exceção a forma base de arcosiano), vão da maestria 0 até 10, com cada nível aumentando os atributos dados pela mesma em 1%, totalizando +10% de atributos com a maestria máxima. Para melhorar a maestria, basta utilizar a transformação.
+
+O nível da skill racial aumenta em 0.5% ou 1% os atributos concedidos pelas formas, dependendo da raça.
+
+## Trades
+
+### Raimundo
+
+- 1 Lodestone = 1 Iron Crystal
+-  
+
+### Bulma
+
+- 
