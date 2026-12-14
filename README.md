@@ -6,6 +6,9 @@
 3. [Atributos](#atributos)
 4. [Classes](#classes)
 5. [Raças](#raças)
+6. [Skills](#skills)
+7. [Técnicas de Ki](#técnicas-de-ki)
+8. [Maestria de transformações](#maestria-de-transformações)
 
 ## Instalação
 
@@ -14,6 +17,10 @@ Clique no "modpack.zip" para baixá-lo e então abra o [Prism Launcher](https://
 ## Como Começar
 
 Leia com calma este documento para saber o que cada raça e classe faz, então pressione V (tecla padrão) para iniciar a criação de personagem. Ao fim dela, tenha certeza de selecionar "Ki" como seu Power Type.
+
+Perceberá que começou o jogo com 3 lingotes de cobalto, dois gravetos e uma semente dos deuses. Use o cobalto para fazer uma picareta ou machado. Este material é um de muitos que possui habilidades especiais configuráveis com a tecla Alt (tecla padrão).
+
+Ao morrer, será transportado ao Outro Mundo™, onde sofrerá uma penalidade de 5 minutos antes que possa reviver e ser transportado de volta ao spawn do mundo. Também há a possibilidade de viajar o Caminho da Serpente™ para chegar ao planeta do Kaioh do norte, que ensina skills diferentes do Kami-sama
 
 ## Atributos
 
@@ -62,9 +69,9 @@ Classe mais balanceada.
 - Max Ki: 400%
 - Max Skills: 200%
 - Speed: 125%
-- Regen Rate Body: 150%
-- Regen Rate Stamina: 200%
-- Regen Rate Energy: 100%
+- Regen Rate Body: 120%
+- Regen Rate Stamina: 120%
+- Regen Rate Energy: 120%
 - Flying: 100%
 
 ### Spiritualist
@@ -79,9 +86,9 @@ Classe para melhor uso de ki.
 - Max Ki: 400%
 - Max Skills: 0%
 - Speed: 125%
-- Regen Rate Body: 150%
-- Regen Rate Stamina: 200%
-- Regen Rate Energy: 100%
+- Regen Rate Body: 80%
+- Regen Rate Stamina: 100%
+- Regen Rate Energy: 200%
 - Flying: 100%
 
 ### Warrior
@@ -164,6 +171,8 @@ O namekiano consegue regenerar sua vida ao carregar o ki (botão C por padrão) 
 
 Enquanto transformado em uma forma abaixo da forma final, e abaixo de 50% da liberação de poder, se ganha PP (power points). Power points multiplicam em 1% por ponto os atributos, desde que a liberação de poder esteja em 100%, ponto em que são gastos de acordo com o nível da transformação. Quanto mais fraca a forma anterior a forma final, mais PP se ganha com o tempo.
 
+A raça arcosiana é a única em que a forma base (forma final) possui maestria a ser melhorada.
+
 #### Transformações
 
 - Form 0: -70%
@@ -200,7 +209,7 @@ Assim como o namekiano, o majin consegue se curar ao carregar o ki (botão C por
 
 - Atributo em destaque: Body +20%
 
-#### Habilidade "Única": Human Spirit
+#### Habilidade Única: Human Spirit
 
 Ao chegar em 30% da vida, o humano ganha +10% CON e +10% DEX por 3 minutos, com cooldown de 10 minutos.
 
@@ -215,5 +224,8 @@ Por conveniência, todas skills são ensinadas pelo Kami-Sama no spawn da terra
 
 ## Técnicas de Ki
 
+depois escrevo
+
 ## Maestria de transformações
 
+Todas formas, exceto a base (com exceção a forma base de arcosiano), vão da maestria 0 até 10, com cada nível aumentando os atributos dados pela mesma em 1%, totalizando +10% de atributos com a maestria máxima. Para melhorar a maestria, basta utilizar a transformação.
