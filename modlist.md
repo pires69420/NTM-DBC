@@ -27,6 +27,7 @@
 - Infernal Mobs (InfernalMobs\-1\.11\.1\-GTNH\.jar)
 - Inventory Bogo Sorter (bogosorter\-1\.4\.2\-GTNH\.jar)
 - JBRA\-Client\-v1\.6\.52 (JBRA\-Client\-v1\.6\.52\.jar)
+- JFamilyC\-v1\.2\.18 (JFamilyC\-v1\.2\.18\.jar)
 - JRMCore\-v1\.3\.51 (JRMCore\-v1\.3\.51\.jar)
 - JourneyMap (journeymap\-forge\-1\.7\.10\-6\.0\.10\.jar)
 - MobsInfo (mobsinfo\-0\.6\.0\-GTNH\.jar)
