@@ -24,7 +24,7 @@ Leia com calma este documento para saber o que cada raça e classe faz, então p
 
 Para ficar mais forte, é necessário farmar TP (training points), que é ganho lutando e treinando. Eu tomei o cuidado de enfraquecer o player de tal modo que mobs vanilla apresentam perigo real no início, então se equipe e use os treinos de concentração e air boxing diários. Tenha paciência, pois o progresso de poder é lento.
 
-Perceberá que começou o jogo com 3 lingotes de cobalto, dois gravetos e uma semente dos deuses. Use o cobalto para fazer uma picareta ou machado. Este material é um de muitos que possui habilidades especiais configuráveis com a tecla Alt (tecla padrão). Não me agrada quando ferramentas quebram, então adicionei um mod que dá a todos os itens a tag de inquebrável.
+Perceberá que começou o jogo com 3 lingotes de cobalto, dois gravetos, uma semente dos deuses e um peso de peso 5. Use o cobalto para fazer uma picareta ou machado. Este material é um de muitos que possui habilidades especiais configuráveis com a tecla Alt (tecla padrão). Não me agrada quando ferramentas quebram, então adicionei um mod que dá a todos os itens a tag de inquebrável. Para equipar o peso e roupas, segura Ctrl (tecla padrão) e abra o inventário.
 
 Ao morrer, será transportado ao Outro Mundo™, onde sofrerá uma penalidade de 5 minutos antes que possa reviver e ser transportado de volta ao spawn do mundo. Também há a possibilidade de viajar o Caminho da Serpente™ para chegar ao planeta do Kaioh do norte, cuja função é treinar e aprender skills diferentes das de Kami-sama.
 
@@ -44,7 +44,7 @@ NEI (Not Enough Items) é o seu melhor amigo, juntamente da [wiki](https://nucle
 - Melee Damage (Strength): dano de ataques corpo-a-corpo
 - Defense (Dexterity): redução de dano
 - Body (Constitution): quantidade máxima de vida
-- Action Time (Constitution): velocidade de ataque e endlag dos mesmos (?)
+- Action Time (Constitution): endlag de ataques (?)
 - Ki Power (Will Power): dano de ataques de ki
 - Max Ki (Spirit): quantidade máxima de ki
 - Running (Dexterity): velocidade de corrida
