@@ -10,6 +10,7 @@
 7. [Técnicas de Ki](#técnicas-de-ki)
 8. [Maestria de transformações](#maestria-de-transformações)
 9. [Trades](#trades)
+10. [Outras Versões](outras-versões)
 
 ---
 
@@ -19,7 +20,7 @@ Este modpack não abrange conteúdo de Drago Ball Super e tampouco de Dragon Bal
 
 ## Instalação
 
-Vá em releases e clique em "modpack.zip" para baixá-lo e então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a. Alternativamente poderá baixar todo o repositório e adicionar as pastas manualmente à uma nova instância forge 1.7.10.
+Acesse [este link]() (mediafire porquê o GitHub é uma bixinha que não aceita arquivos moderadamente grandes) para baixar a versão mais recente, então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a. Alternativamente poderá extrair o zip e adicionar as pastas manualmente à uma nova instância forge 1.7.10.
 
 ## Como Começar
 
@@ -252,7 +253,7 @@ Por conveniência, a maioria das skills são ensinadas pelo Kami-sama no spawn d
 - Meditation - 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurafa
 - Ki Boost - 800 TP, 10 MND: melhora a reserva de ki em 1% por nível
 - Ki Sense - 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
-- Fusion - 300 TP, 10 MND: funde dois players, com apenas um tomando o controle do corpo enquanto o outro apenas carrega o ki; cada nível melhora a chance de sucesso em 10%, que leva o nível de fusão de ambos players em consideração
+- Fusion - 3000 TP, 10 MND: funde dois players, com apenas um tomando o controle do corpo enquanto o outro apenas carrega o ki; cada nível melhora a chance de sucesso em 10%, que leva o nível de fusão de ambos players em consideração
 
 ### Ensinadas por kaioh do norte
 
