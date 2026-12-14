@@ -16,7 +16,7 @@ Modpack com NTM: Space e Dragon Block C como mods principais, contendo OpenCompu
 
 ## Instalação
 
-Clique no "modpack.zip" para baixá-lo e então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a.
+Vá em releases e clique em "modpack.zip" para baixá-lo e então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a. Alternativamente poderá baixar todo o repositório e adicionar as pastas manualmente à uma nova instância forge 1.7.10.
 
 ## Como Começar
 
