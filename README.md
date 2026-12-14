@@ -2,7 +2,10 @@
 # NTM DBC
 
 1. [Instalação](#instalação)
-2. [Como Começar](#como começar)
+2. [Como Começar](#como-começar)
+3. [Atributos](#atributos)
+4. [Classes](#classes)
+5. [Raças](#raças)
 
 ## Instalação
 
