@@ -10,6 +10,10 @@
 7. [Técnicas de Ki](#técnicas-de-ki)
 8. [Maestria de transformações](#maestria-de-transformações)
 
+---
+
+Modpack com NTM: Space e Dragon Block C como mods principais, contendo OpenComputers, Applied Energistics 2, Buildcraft, Bibliocraft, CustomNPC+ DBC Addon e outros como suporte. Não julgue meus gostos.
+
 ## Instalação
 
 Clique no "modpack.zip" para baixá-lo e então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a.
@@ -18,9 +22,13 @@ Clique no "modpack.zip" para baixá-lo e então abra o [Prism Launcher](https://
 
 Leia com calma este documento para saber o que cada raça e classe faz, então pressione V (tecla padrão) para iniciar a criação de personagem. Ao fim dela, tenha certeza de selecionar "Ki" como seu Power Type.
 
-Perceberá que começou o jogo com 3 lingotes de cobalto, dois gravetos e uma semente dos deuses. Use o cobalto para fazer uma picareta ou machado. Este material é um de muitos que possui habilidades especiais configuráveis com a tecla Alt (tecla padrão).
+Para ficar mais forte, é necessário farmar TP (training points), que é ganho lutando e treinando. Eu tomei o cuidado de enfraquecer o player de tal modo que mobs vanilla apresentam perigo real no início, então se equipe e use os treinos de concentração e air boxing diários. Tenha paciência, pois o progresso de poder é lento.
 
-Ao morrer, será transportado ao Outro Mundo™, onde sofrerá uma penalidade de 5 minutos antes que possa reviver e ser transportado de volta ao spawn do mundo. Também há a possibilidade de viajar o Caminho da Serpente™ para chegar ao planeta do Kaioh do norte, que ensina skills diferentes do Kami-sama
+Perceberá que começou o jogo com 3 lingotes de cobalto, dois gravetos e uma semente dos deuses. Use o cobalto para fazer uma picareta ou machado. Este material é um de muitos que possui habilidades especiais configuráveis com a tecla Alt (tecla padrão). Não me agrada quando ferramentas quebram, então adicionei um mod que dá a todos os itens a tag de inquebrável.
+
+Ao morrer, será transportado ao Outro Mundo™, onde sofrerá uma penalidade de 5 minutos antes que possa reviver e ser transportado de volta ao spawn do mundo. Também há a possibilidade de viajar o Caminho da Serpente™ para chegar ao planeta do Kaioh do norte, cuja função é treinar e aprender skills diferentes das de Kami-sama.
+
+NEI (Not Enough Items) é o seu melhor amigo, juntamente da [wiki](https://nucleartech.wiki/wiki/Main_Page), use-os para saber o que fazer no NTM. Geralmente se começa com uma stirling engine ou solar boiler como geração, e crucible, blast furnace, burner press e shredder como máquinas. Então se segue o refinamento de petróleo.
 
 ## Atributos
 
