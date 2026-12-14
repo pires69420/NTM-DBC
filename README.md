@@ -282,9 +282,14 @@ O nível da skill racial aumenta em 0.5% ou 1% os atributos concedidos pelas for
 
 ### Raimundo
 
-- 1 Lodestone = 1 Iron Crystal
--  
+- 1 Lodestone <- 1 Iron Crystal
+- 1 par de Porata <- 2 Starmetal Ring
+- 1 Flat Stamp (Desh) <- 4 Rare Earth Ore Chunk
+- 1 Charged Certus Quartz Crystal <- 1 Certus Quartz Crystal, 1 Nether Quartz, 1 Potato Battery
+- 2 Mustard Willow <- 1 Dispenser Canister: High-Performance Solvent
+- 1 Katchin Shard <- 1 Australium Nugget
+- 1 Namek Dragon Block <- 1 Dragon Block
 
 ### Bulma
 
-- 
+- umas cápsula ai
