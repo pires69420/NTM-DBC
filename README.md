@@ -254,6 +254,7 @@ Por conveniência, a maioria das skills são ensinadas pelo Kami-sama no spawn d
 - Ki Boost = 800 TP, 10 MND: melhora a reserva de ki em 1% por nível
 - Ki Sense = 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
 - Fusion = 3000 TP, 10 MND: funde dois players, com apenas um tomando o controle do corpo enquanto o outro apenas carrega o ki; cada nível melhora a chance de sucesso em 10%, que leva o nível de fusão de ambos players em consideração
+- Dash = 50 TP, 5 MND: abilita o dash (feito com Ctrl + a/s/d) e melhora velocidade de corrida
 
 ### Ensinadas por kaioh do norte
 
@@ -284,12 +285,13 @@ O nível da skill racial aumenta em 0.5% ou 1% os atributos concedidos pelas for
 ### Raimundo
 
 - 1 Lodestone <- 1 Iron Crystal
-- 1 par de Porata <- 2 Starmetal Ring
+- 1 par de Porata <- 2 Starmetal Ring + 2 Lapis Lazuli Block
 - 1 Flat Stamp (Desh) <- 4 Rare Earth Ore Chunk
-- 1 Charged Certus Quartz Crystal <- 1 Certus Quartz Crystal, 1 Nether Quartz, 1 Potato Battery
+- 1 Charged Certus Quartz Crystal <- 1 Certus Quartz Crystal + 1 Potato Battery
 - 2 Mustard Willow <- 1 Dispenser Canister: High-Performance Solvent
 - 1 Katchin Shard <- 1 Australium Nugget
 - 1 Namek Dragon Block <- 1 Dragon Block
+- 1 Filhote de Francisco <- 1 Egg
 
 ### Bulma
 
