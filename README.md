@@ -16,7 +16,7 @@
 
 Modpack com NTM: Space e Dragon Block C como mods principais, contendo OpenComputers, Applied Energistics 2, Buildcraft, Bibliocraft, CustomNPC+ DBC Addon e outros como suporte. Não julgue meus gostos.
 
-Este modpack não abrange conteúdo de Drago Ball Super e tampouco de Dragon Ball GT. Além disso, os sistemas de sagas (modo história) e viagem para namekusei e vegeta estão desabilitados.
+Este modpack não abrange conteúdo de Dragon Ball Super e tampouco de Dragon Ball GT.
 
 ## Instalação
 
@@ -294,3 +294,7 @@ O nível da skill racial aumenta em 0.5% ou 1% os atributos concedidos pelas for
 ### Bulma
 
 - umas cápsula ai
+
+## Outras Versões
+
+- 
