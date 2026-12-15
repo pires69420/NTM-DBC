@@ -246,32 +246,32 @@ Por conveniência, a maioria das skills são ensinadas pelo Kami-sama no spawn d
 
 ### Ensinadas por Kami-sama
 
-- Fly - 600 TP, 5 MND: abilita o voo e melhora velocidade de voo
-- Jump - 40 TP, 5 MND: melhora altura do pulo e reduz dano de queda em 100 blocos por nível
-- Potential Unlock - 400 TP, 5 MND: dá a capacidade de exercer acima de 50% do poder
-- Endurance - 150 TP, 10 MND: redução de dano extra
-- Meditation - 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurafa
-- Ki Boost - 800 TP, 10 MND: melhora a reserva de ki em 1% por nível
-- Ki Sense - 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
-- Fusion - 3000 TP, 10 MND: funde dois players, com apenas um tomando o controle do corpo enquanto o outro apenas carrega o ki; cada nível melhora a chance de sucesso em 10%, que leva o nível de fusão de ambos players em consideração
+- Fly = 600 TP, 5 MND: abilita o voo e melhora velocidade de voo
+- Jump = 40 TP, 5 MND: melhora altura do pulo e reduz dano de queda em 100 blocos por nível
+- Potential Unlock = 400 TP, 5 MND: dá a capacidade de exercer acima de 50% do poder
+- Endurance = 150 TP, 10 MND: redução de dano extra
+- Meditation = 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurada
+- Ki Boost = 800 TP, 10 MND: melhora a reserva de ki em 1% por nível
+- Ki Sense = 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
+- Fusion = 3000 TP, 10 MND: funde dois players, com apenas um tomando o controle do corpo enquanto o outro apenas carrega o ki; cada nível melhora a chance de sucesso em 10%, que leva o nível de fusão de ambos players em consideração
 
 ### Ensinadas por kaioh do norte
 
-- Fly - 600 TP, 5 MND: abilita o voo e melhora velocidade de voo
-- Potential Unlock - 400 TP, 5 MND: dá a capacidade de exercer acima de 50% do poder
-- Endurance - 150 TP, 10 MND: redução de dano extra
-- Meditation - 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurafa
-- Ki Sense - 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
-- Ki Protection - 700 TP, 10 MND: reduz o dano recebido ao custo de ki
-- Ki Fist - 1000 TP, 10 MND: aumenta o dano corporal ao custo de ki; pode ser combado com Ki Infuse para armas feitas de ki
-- Ki Infuse - 200 TP, 10 MND: aumenta o dano de projéteis (não contando ataques de ki) ao custo de ki; pode ser combado com Ki Fist para armas feitas de ki
-- Defense Penetration - 600 TP, 10 MND: ignora a defesa do oponente em 1% por nível
-- Instant Transmission - 5000 TP, 10 MND: teleporta o usuário e até mais pessoas até a entidade mirada, mesmo através de paredes, ou até um membro de seu grupo ao apertar do botão de função secundária (Alt por padrão) + M2
-- Kaioken - 400 TP, 15 MND: transformação que multiplica o dano do usuário em até 250% mas apresenta risco de vida
+- Fly = 600 TP, 5 MND: abilita o voo e melhora velocidade de voo
+- Potential Unlock = 400 TP, 5 MND: dá a capacidade de exercer acima de 50% do poder
+- Endurance = 150 TP, 10 MND: redução de dano extra
+- Meditation = 250 TP, 10 MND: recupera ki ao carregar ou passivamente, de acordo com a opção configurada
+- Ki Sense = 300 TP, 10 MND: dá a capacidade de sentir e comparar o poder de outros seres vivos (use com a tecla de função do scouter (F4 por padrão))
+- Ki Protection = 700 TP, 10 MND: reduz o dano recebido ao custo de ki
+- Ki Fist = 1000 TP, 10 MND: aumenta o dano corporal ao custo de ki; pode ser combado com Ki Infuse para armas feitas de ki que aumenta o dano físico
+- Ki Infuse = 200 TP, 10 MND: aumenta o dano de projéteis (não contando ataques de ki) ao custo de ki; pode ser combado com Ki Fist para armas feitas de ki que aumenta o dano físico
+- Defense Penetration = 600 TP, 10 MND: ignora a defesa do oponente em 1% por nível
+- Instant Transmission = 5000 TP, 10 MND: teleporta o usuário e até mais pessoas até a entidade mirada, mesmo através de paredes, ou até um membro de seu grupo ao apertar do botão de função secundária (Alt por padrão) + M2
+- Kaioken = 400 TP, 15 MND: transformação que multiplica o dano do usuário em até 250% mas apresenta risco de vida
 
 ## Técnicas de Ki
 
-depois escrevo mas da pra criar, upar e ensinar ataques de ki
+depois escrevo. da pra criar, upar e ensinar ataques de ki
 
 ## Maestria de transformações
 
