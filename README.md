@@ -31,10 +31,6 @@ Acesse o link mediafire na release mais recente (mediafire porquê o GitHub é u
 
 Ao iniciar o jogo, deverá selecionar uma versão de java igual ou superior a 17 e disponibilidade de memória RAM, mas não se assuste.
 
-## Servidor
-
-Baixe e instale a versão mais recente de [ZeroTier](https://www.zerotier.com/download/) para seu sistema, então adicione a rede com o id: 8850338390946306, depois me notifique para que possa aceitá-lo. Após isso, adicione o ip de servidor na tela de multijogador: 192.168.196.37:25565.
-
 ## Como Começar
 
 Leia com calma este documento para saber o que cada raça e classe faz, então pressione V (tecla padrão) para iniciar a criação de personagem. Ao fim dela, tenha certeza de selecionar "Ki" como seu Power Type.
