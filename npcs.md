@@ -1,5 +1,13 @@
 # NPCs
 
+1. [Kami-sama](#kami-sama)
+2. [Karin](#karin)
+3. [Kaioh do norte](#kaioh-do-norte)
+3. [Raimundo](#raimundo)
+4. [Bulma](#bulma)
+
+---
+
 Nenhum NPC adicionado pelo DBC, com excessão de mobs e Emma Daioh, está disponível. Para combater este problema, criei alguns NPCs que cobrem funcionalidades vitais.
 
 ## Kami-sama
