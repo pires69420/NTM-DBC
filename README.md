@@ -10,7 +10,7 @@
 7. [Técnicas de Ki](#técnicas-de-ki)
 8. [Maestria de transformações](#maestria-de-transformações)
 9. [Trades](#trades)
-10. [Outras Versões](outras-versões)
+10. [Outras Versões](#outras-versões)
 
 ---
 
