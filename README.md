@@ -86,7 +86,7 @@ Classe mais balanceada.
 - Regen Rate Body: 120%
 - Regen Rate Stamina: 120%
 - Regen Rate Energy: 120%
-- Flying: 100%
+- Flying: 140%
 
 ### Spiritualist
 
@@ -103,7 +103,7 @@ Classe para melhor uso de ki.
 - Regen Rate Body: 80%
 - Regen Rate Stamina: 100%
 - Regen Rate Energy: 200%
-- Flying: 100%
+- Flying: 140%
 
 ### Warrior
 
@@ -120,7 +120,7 @@ Classe focada em combate corpo-a-corpo.
 - Regen Rate Body: 150%
 - Regen Rate Stamina: 200%
 - Regen Rate Energy: 100%
-- Flying: 100%
+- Flying: 140%
 
 ## Raças
 
