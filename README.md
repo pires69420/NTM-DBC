@@ -10,7 +10,6 @@
 7. [Técnicas de Ki](#técnicas-de-ki)
 8. [Maestria de transformações](#maestria-de-transformações)
 9. [Trades](#trades)
-10. [Outras Versões](#outras-versões)
 
 ---
 
@@ -20,7 +19,7 @@ Este modpack não abrange conteúdo de Dragon Ball Super e tampouco de Dragon Ba
 
 ## Instalação
 
-Acesse [este link]() (mediafire porquê o GitHub é uma bixinha que não aceita arquivos moderadamente grandes) para baixar a versão mais recente, então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a. Alternativamente poderá extrair o zip e adicionar as pastas manualmente à uma nova instância forge 1.7.10.
+Acesse o link mediafire na release mais recente (mediafire porquê o GitHub é uma bixinha que não aceita arquivos moderadamente grandes) para baixar a versão mais recente, então abra o [Prism Launcher](https://prismlauncher.org/download/), vá em "Add Instance" e importe-a. Alternativamente poderá extrair o zip e adicionar as pastas manualmente à uma nova instância forge 1.7.10.
 
 ## Como Começar
 
@@ -296,7 +295,3 @@ O nível da skill racial aumenta em 0.5% ou 1% os atributos concedidos pelas for
 ### Bulma
 
 - umas cápsula ai
-
-## Outras Versões
-
-- 
